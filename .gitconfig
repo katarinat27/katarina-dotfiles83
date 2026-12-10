@@ -1,0 +1,6 @@
+[user]
+	name = Katarina Tandon
+	email = katarinat27@users.noreply.github.com
+[alias]
+	st = status -sb
+	co = checkout
